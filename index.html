@@ -1,0 +1,346 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+
+    <meta name="viewport"
+          content="width=device-width, initial-scale=1.0">
+
+    <meta name="description"
+          content="Explore the creative portfolio of Alex Styles, a graphic designer specializing in branding, digital design, and visual storytelling.">
+
+    <title>Alex Styles | Graphic Designer</title>
+
+    <!-- External CSS -->
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- =====================================
+         HEADER AND NAVIGATION
+    ====================================== -->
+
+    <header>
+        <nav aria-label="Main navigation">
+
+            <h1 class="logo">Alex Styles</h1>
+
+           <ul>
+    <li>
+        <a href="#home" data-tooltip="Go to homepage">
+            Home
+        </a>
+    </li>
+
+    <li>
+        <a href="#about" data-tooltip="Learn more about Alex">
+            About Me
+        </a>
+    </li>
+
+    <li>
+        <a href="#portfolio" data-tooltip="Explore creative projects">
+            Portfolio
+        </a>
+    </li>
+
+    <li>
+        <a href="#contact" data-tooltip="Get in touch with Alex">
+            Contact
+        </a>
+    </li>
+</ul>
+
+        </nav>
+    </header>
+
+
+    <!-- =====================================
+         MAIN CONTENT
+    ====================================== -->
+
+    <main>
+
+        <!-- HOME SECTION -->
+
+        <section id="home" class="hero">
+
+            <h2>Hello, I'm Alex Styles</h2>
+
+            <p>
+                Creative Graphic Designer |
+                Branding Specialist |
+                Visual Storyteller
+            </p>
+
+            <a href="#portfolio" class="btn">
+                View My Work
+            </a>
+
+        </section>
+
+
+        <!-- ABOUT ME SECTION -->
+
+        <section id="about">
+
+            <h2>About Me</h2>
+
+            <p>
+                I'm Alex Styles, a passionate graphic
+                designer who loves creating beautiful
+                and meaningful visual experiences.
+
+                I specialize in branding, digital
+                design, and creative storytelling.
+            </p>
+
+        </section>
+
+
+  <!-- PORTFOLIO SECTION -->
+
+<section id="portfolio">
+
+    <h2>My Portfolio</h2>
+
+    <div class="portfolio-container">
+
+        <!-- PROJECT 1 -->
+
+        <article class="project">
+
+            <img
+                src="project1.jpg"
+                alt="Brand identity design project"
+                loading="lazy"
+                width="600"
+                height="400"
+            >
+
+            <h3>Brand Identity</h3>
+
+            <p>
+                Creative branding and logo design.
+            </p>
+
+            <button
+                type="button"
+                class="btn project-btn"
+                data-project="1"
+                aria-haspopup="dialog"
+                aria-controls="project-modal"
+            >
+                View Details
+            </button>
+
+        </article>
+
+        <!-- PROJECT 2 -->
+
+        <article class="project">
+
+            <img
+                src="project2.jpg"
+                alt="Social media graphics project"
+                loading="lazy"
+                width="600"
+                height="400"
+            >
+
+            <h3>Social Media Design</h3>
+
+            <p>
+                Engaging graphics for digital platforms.
+            </p>
+
+            <button
+                type="button"
+                class="btn project-btn"
+                data-project="2"
+                aria-haspopup="dialog"
+                aria-controls="project-modal"
+            >
+                View Details
+            </button>
+
+        </article>
+
+        <!-- PROJECT 3 -->
+
+        <article class="project">
+
+            <img
+                src="project3.jpg"
+                alt="Poster design project"
+                loading="lazy"
+                width="600"
+                height="400"
+            >
+
+            <h3>Poster Design</h3>
+
+            <p>
+                Modern and visually appealing posters.
+            </p>
+
+            <button
+                type="button"
+                class="btn project-btn"
+                data-project="3"
+                aria-haspopup="dialog"
+                aria-controls="project-modal"
+            >
+                View Details
+            </button>
+
+        </article>
+
+    </div>
+
+</section>
+       <!-- =====================================
+     CONTACT SECTION
+====================================== -->
+
+<section id="contact">
+
+    <h2>Contact Me</h2>
+
+    <p>
+        Have a project in mind?
+        Let's create something amazing together!
+    </p>
+
+    <form class="contact-form"
+          action="mailto:alex@example.com"
+          method="post"
+          enctype="text/plain">
+
+        <!-- Name -->
+
+        <div class="form-group">
+
+            <label for="name">Full Name</label>
+
+            <input
+                type="text"
+                id="name"
+                name="name"
+                placeholder="Enter your full name"
+                autocomplete="name"
+                required
+            >
+
+        </div>
+
+        <!-- Email -->
+
+        <div class="form-group">
+
+            <label for="email">Email Address</label>
+
+            <input
+                type="email"
+                id="email"
+                name="email"
+                placeholder="Enter your email"
+                autocomplete="email"
+                required
+            >
+
+        </div>
+
+        <!-- Subject -->
+
+        <div class="form-group">
+
+            <label for="subject">Subject</label>
+
+            <input
+                type="text"
+                id="subject"
+                name="subject"
+                placeholder="Project inquiry"
+                required
+            >
+
+        </div>
+
+        <!-- Message -->
+
+        <div class="form-group">
+
+            <label for="message">Your Message</label>
+
+            <textarea
+                id="message"
+                name="message"
+                rows="5"
+                placeholder="Tell me about your project"
+                required
+            ></textarea>
+
+        </div>
+
+        <!-- Submit Button -->
+
+        <button type="submit" class="btn">
+            Send Message
+        </button>
+
+    </form>
+
+</section>
+    </main>
+<!-- PROJECT DETAILS MODAL -->
+
+<dialog id="project-modal"
+        class="modal"
+        aria-labelledby="modal-title"
+        aria-describedby="modal-description">
+
+    <div class="modal-content">
+
+        <button
+            type="button"
+            class="modal-close"
+            aria-label="Close project details"
+        >
+            &times;
+        </button>
+
+        <h2 id="modal-title">Project Details</h2>
+
+        <img
+            id="modal-image"
+            src="project1.jpg"
+            alt=""
+            width="600"
+            height="400"
+        >
+
+        <p id="modal-description"></p>
+
+    </div>
+
+</dialog>
+
+    <!-- =====================================
+         FOOTER
+    ====================================== -->
+
+    <footer>
+
+        <p>
+            &copy; 2026 Alex Styles.
+            All Rights Reserved.
+        </p>
+
+    </footer>
+<script src="script.js" defer></script>
+</body>
+
+</html>
